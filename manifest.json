@@ -1,0 +1,18 @@
+{
+  "name": "A2B Hop Rider",
+  "short_name": "A2B Hop",
+  "description": "Instant and scheduled premium rides across NW Ohio & SE Michigan. Driver-first. Transparent pricing.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
